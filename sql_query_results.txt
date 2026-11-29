@@ -1,0 +1,33 @@
+1. Show my full profile
+SELECT * FROM profile;
+profile_id | full_name | programme | bio
+1 | Lukas Omare Ayega | Bachelor of Science in Environmental Science | I am an Environmental Science student at Jomo Kenyatta University of Agriculture and Technology. My academic interests include environmental conservation, pollution control and ecosystem management. Through coursework and practical activities, I have developed skills in research, report writing, teamwork and environmental data collection. I hope to contribute to environmental protection and sustainable development.
+
+2. Movies in rank order
+SELECT title, release_year FROM movie ORDER BY my_rank;
+title | release_year
+The Pursuit of Happyness | 2006
+Black Panther | 2018
+Interstellar | 2014
+Spider-Man: Into the Spider-Verse | 2018
+Hidden Figures | 2016
+
+3. Movies released after 2010
+SELECT title FROM movie WHERE release_year > 2010;
+title
+Black Panther
+Interstellar
+Spider-Man: Into the Spider-Verse
+Hidden Figures
+
+4. My name with each hobby
+SELECT profile.full_name, hobby.hobby_name FROM profile JOIN hobby ON hobby.profile_id = profile.profile_id;
+full_name | hobby_name
+Lukas Omare Ayega | Football
+Lukas Omare Ayega | Music
+Lukas Omare Ayega | Environmental activities
+
+5. Count my skills
+SELECT COUNT(*) FROM skill;
+COUNT(*)
+8

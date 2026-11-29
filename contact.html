@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Academic portfolio of Lukas Omare Ayega, Environmental Science student.">
+<title>Contact | Ayega Lukas</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Ayega Lukas</h1><p>Environmental Science Student | JKUAT</p></header>
+<nav aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="academic.html" class="">Academic Journey</a><a href="hobbies.html" class="">Hobbies</a><a href="movies.html" class="">Top 5 Movies</a><a href="contact.html" class="active">Contact</a></nav><main>
+<section class="card"><img class="tile-img" src="images/contact.svg" alt="Illustration of an envelope representing communication">
+<h2>Let's Connect!</h2><p>I'd be happy to connect about environmental projects, academic opportunities and learning experiences.</p>
+<ul><li><a href="mailto:ayegalucas16@gmail.com">Email: ayeglucas16@gmail.com</a></li></ul>
+<p class="small">Social media links can be added after confirming the correct public profile URLs. A phone number and home address have been left off the public website for privacy.</p></section>
+<section class="card"><h2>Send me a message</h2>
+<p class="notice">The instructor must provide the real form action address. Replace the placeholder before using this form online. It will not send messages until connected to the instructor's server.</p>
+<form action="submit.php" method="post"><label for="sender_name">Your name</label><input id="sender_name" name="sender_name" type="text" required>
+<label for="sender_email">Your email</label><input id="sender_email" name="sender_email" type="email" required>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+<button class="btn" type="submit">Send message</button></form></section>
+</main>
+<footer><p>&copy; 2026 Ayega Lukas | ICS 2216 Applied Computing, JKUAT</p></footer>
+<!-- Paste this at the bottom of your contact.html (inside <main> or before </body>). -->
+<section class="card">
+  <h2>Send me a message</h2>
+  <form action="/my-portfolio/submit.php" method="post">
+    <p><label for="name">Your name</label><br>
+       <input type="text" id="name" name="sender_name" required maxlength="80"></p>
+    <p><label for="email">Your email</label><br>
+       <input type="email" id="email" name="sender_email" required></p>
+    <p><label for="msg">Message</label><br>
+       <textarea id="msg" name="message" rows="4" required maxlength="1000"></textarea></p>
+    <!-- spam trap: humans leave this empty -->
+    <div style="position:absolute;left:-9999px" aria-hidden="true">
+      <label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+    </div>
+    <button class="btn" type="submit">Send</button>
+  </form>
+</section></body></html>

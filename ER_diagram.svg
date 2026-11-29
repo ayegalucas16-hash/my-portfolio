@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="1100" height="650" fill="#f8fafc"/>
+<style>text{font-family:Arial,sans-serif;fill:#172554}.box{fill:#fff;stroke:#166534;stroke-width:3}.head{fill:#dcfce7}.line{stroke:#334155;stroke-width:3;fill:none}.label{font-size:18px}.small{font-size:15px}</style>
+<rect class="box" x="390" y="35" width="320" height="150" rx="12"/><rect class="head" x="390" y="35" width="320" height="42" rx="10"/>
+<text x="550" y="63" text-anchor="middle" font-size="23" font-weight="bold">PROFILE</text>
+<text x="415" y="105" class="label">PK profile_id</text><text x="415" y="135" class="label">full_name</text><text x="415" y="163" class="label">programme, bio</text>
+<g>
+<rect class="box" x="35" y="390" width="220" height="170" rx="10"/><rect class="head" x="35" y="390" width="220" height="40" rx="8"/><text x="145" y="418" text-anchor="middle" font-size="21" font-weight="bold">SKILL</text><text x="55" y="460" class="label">PK skill_id</text><text x="55" y="490" class="label">FK profile_id</text><text x="55" y="520" class="label">skill_name, level</text>
+<rect class="box" x="305" y="390" width="220" height="170" rx="10"/><rect class="head" x="305" y="390" width="220" height="40" rx="8"/><text x="415" y="418" text-anchor="middle" font-size="21" font-weight="bold">HOBBY</text><text x="325" y="460" class="label">PK hobby_id</text><text x="325" y="490" class="label">FK profile_id</text><text x="325" y="520" class="label">hobby_name, description</text>
+<rect class="box" x="575" y="390" width="220" height="170" rx="10"/><rect class="head" x="575" y="390" width="220" height="40" rx="8"/><text x="685" y="418" text-anchor="middle" font-size="21" font-weight="bold">MOVIE</text><text x="595" y="460" class="label">PK movie_id</text><text x="595" y="490" class="label">FK profile_id</text><text x="595" y="520" class="label">title, year, rank</text>
+<rect class="box" x="845" y="390" width="220" height="170" rx="10"/><rect class="head" x="845" y="390" width="220" height="40" rx="8"/><text x="955" y="418" text-anchor="middle" font-size="21" font-weight="bold">ENQUIRY</text><text x="865" y="460" class="label">PK enquiry_id</text><text x="865" y="490" class="label">FK profile_id</text><text x="865" y="520" class="label">sender, email, message</text>
+</g>
+<path class="line" d="M450 185 L145 390 M500 185 L415 390 M600 185 L685 390 M650 185 L955 390"/>
+<text x="255" y="280" class="label">1 : many</text><text x="435" y="280" class="label">1 : many</text><text x="650" y="280" class="label">1 : many</text><text x="820" y="280" class="label">1 : many</text>
+<text x="550" y="615" text-anchor="middle" class="small">Each child table contains profile_id as a foreign key referencing PROFILE.profile_id</text>
+</svg>
